@@ -38,7 +38,7 @@
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
     "eslint-plugin-prettier": "5.5.7",
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "sass": "1.105.0",
     "typescript": "6.0.3"
   }
